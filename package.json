@@ -1,0 +1,51 @@
+{
+  "name": "flowforge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FlowForge — a bi-directional engine that turns JavaScript into a live flowchart and turns canvas edits back into code.",
+  "keywords": [
+    "flowchart",
+    "code-visualization",
+    "ast",
+    "javascript",
+    "react-flow",
+    "monaco-editor",
+    "developer-tools",
+    "typescript"
+  ],
+  "author": "shahriar-ahmed-seam",
+  "license": "MIT",
+  "homepage": "https://github.com/shahriar-ahmed-seam/flowforge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shahriar-ahmed-seam/flowforge.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@xyflow/react": "^12.10.1",
+    "acorn": "^8.16.0",
+    "acorn-walk": "^8.3.5",
+    "astring": "^1.9.0",
+    "dagre": "^0.8.5",
+    "elkjs": "^0.11.0",
+    "html-to-image": "^1.11.13",
+    "monaco-editor": "^0.55.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/dagre": "^0.7.54",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
